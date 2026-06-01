@@ -21,6 +21,12 @@ Aplicacion web completa con autenticacion, gestion de tareas, CI/CD y despliegue
 - Cuenta en Render.com (para deployment)
 - GitHub (para CI/CD y repositorio)
 
+## Documento de requerimientos (Fase 1)
+
+El PDF final debe incluir los entregables de la **Fase 1 – Requerimientos y diseño**. La base del contenido está en:
+- `docs/requerimientos.md`
+
+
 ## Desarrollo Local
 
 ### 1. Base de datos (Docker)
